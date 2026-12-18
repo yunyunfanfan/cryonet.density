@@ -1,0 +1,12 @@
+name: cryonet.density
+channels:
+  - conda-forge
+  - nodefaults
+
+dependencies:
+  - python=3.11
+  - numpy=1.26.4
+  - pip
+  - pip:
+      - torch==2.7.1
+      - mrcfile==1.5.4

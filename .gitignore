@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+params/
+output/
+/data/
+*.pt
+*.mrc
+*.map
+*.pdb
+*.cif
+*.mmcif
+*.jsonl
